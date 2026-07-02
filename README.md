@@ -137,7 +137,8 @@ The scanning process repeats continuously for real-time monitoring.
 # 📊 Radar Output
 
 <p align="center">
-![Uploading p2.jpeg…]()
+<img width="577" height="335" alt="p2" src="https://github.com/user-attachments/assets/7d84b277-908c-46fb-b4b3-1446fbe2821f" />
+
 
 
 
@@ -160,11 +161,9 @@ Arduino-Ultrasonic-Radar-Scanner
 │     ├── output.png
 │     └── working.gif
 │
-├── Video
-│     └── demo.mp4
-│
+
 ├── README.md
-└── LICENSE
+
 ```
 
 ---
@@ -186,91 +185,3 @@ Arduino-Ultrasonic-Radar-Scanner
 🟢 Serial Communication
 
 ---
-
-# 🌟 Applications
-
-📡 Mini Radar System
-
-🚗 Obstacle Detection
-
-🤖 Robotics
-
-🏠 Smart Automation
-
-🚁 Drone Navigation
-
-🚘 Autonomous Vehicles
-
-🎓 Educational Demonstration
-
----
-
-# 🔮 Future Enhancements
-
-✨ Increase Detection Range
-
-📶 Add Bluetooth Connectivity
-
-🌐 IoT-Based Remote Monitoring
-
-🛰 360° Scanning using Stepper Motor
-
-📱 Mobile Application Integration
-
-📊 Data Logging
-
-🧠 AI-Based Object Recognition
-
----
-
-# 📈 Project Highlights
-
-🎯 Real-Time Detection
-
-⚡ Fast Response
-
-🔄 Continuous Scanning
-
-💻 Hardware + Software Integration
-
-🛠 Beginner Friendly
-
-📚 Excellent Embedded Systems Learning Project
-
----
-
-# 🤝 Contributions
-
-Contributions are always welcome!
-
-If you'd like to improve this project:
-
-⭐ Fork the Repository
-
-⭐ Create a New Branch
-
-⭐ Commit your Changes
-
-⭐ Submit a Pull Request
-
----
-
-# 👩‍💻 Author
-
-## Rupali Patel
-
-🎓 Final Year B.Tech (ECE)
-
-🏫 VIT Bhopal University
-
-💡 Passionate about Embedded Systems, IoT & Smart Electronics
-
-🌟 Building Real-World Hardware + Software Solutions
-
----
-
-# ⭐ If you found this project useful...
-
-### 🌟 Please consider giving it a ⭐ on GitHub!
-
-It motivates me to build more exciting Embedded & IoT Projects. 🚀✨
